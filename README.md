@@ -260,7 +260,6 @@ Files:
 
 - [ci/test-posix.sh](./ci/test-posix.sh)
 - [ci/test-powershell.ps1](./ci/test-powershell.ps1)
-- [GitHub Actions CI](./.github/workflows/ci.yml)
 
 Linux or macOS:
 
